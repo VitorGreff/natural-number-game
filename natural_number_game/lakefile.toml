@@ -1,0 +1,10 @@
+name = "natural_number_game"
+version = "0.1.0"
+defaultTargets = ["natural_number_game"]
+
+[[lean_lib]]
+name = "NaturalNumberGame"
+
+[[lean_exe]]
+name = "natural_number_game"
+root = "Main"
